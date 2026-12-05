@@ -88,7 +88,9 @@ function render(d, C) {
   // KPI tiles
   const kpis = [
     [d.total.toLocaleString("en-US"), "Contributions", "in the last 12 months"],
-    [`${current}`, "Current streak", current === 1 ? "day" : "days in a row"],
+    current >= 3
+      ? [`${current}`, "Current streak", "days in a row"]
+      : [`${d.weeks.flat().filter((x) => x.n > 0).length}`, "Active days", "with contributions, past year"],
     [`${longest}`, "Longest streak", "days, past year"],
     [`${d.repos}`, "Public repositories", `${d.stars} stars · ${d.followers} followers`],
   ];
