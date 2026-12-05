@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="380" viewBox="0 0 590 380" role="img" aria-label="Sana — A personal AI assistant on Telegram that sees, remembers and replies in Tanglish via a QLoRA fine-tuned Qwen2.5.">
+
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/></linearGradient>
+  <radialGradient id="aura1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aura2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.28"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  <clipPath id="clip"><rect width="590" height="380" rx="20"/></clipPath>
+</defs>
+<style>
+  .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  
+</style>
+<g clip-path="url(#clip)">
+  <rect width="590" height="380" fill="#09090B"/>
+  
+  <rect width="590" height="164" fill="#111114"/>
+  <rect width="590" height="164" fill="url(#dots)"/>
+  <ellipse cx="530" cy="20" rx="220" ry="120" fill="url(#aura1)"/>
+  <g>
+    <rect x="60" y="34" width="230" height="38" rx="14" fill="#17171C" stroke="#33333C"/><text x="78" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#D4D4D8">Sana, what's in this image?</text>
+    <rect x="270" y="86" width="250" height="38" rx="14" fill="#3B82F6" fill-opacity="0.18" stroke="#3B82F6" stroke-opacity="0.5"/><text x="288" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#FAFAFA">A receipt — total is ₹1,240 ✓</text>
+    <circle cx="540" cy="105" r="12" fill="url(#acc)"/></g>
+  <line x1="0" y1="164" x2="590" y2="164" stroke="#26262D"/>
+  <text x="32" y="204" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#14B8A6" letter-spacing="1.5">MULTIMODAL ASSISTANT</text>
+  <rect x="430" y="186" width="128" height="26" rx="13" fill="#17171C" stroke="#33333C"/><circle cx="446" cy="199" r="3.5" fill="#3B82F6"/><text x="454" y="203.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#D4D4D8">In development</text>
+  <text x="32" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#FAFAFA" letter-spacing="-0.5">Sana</text>
+  <text x="32" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#A1A1AA">A personal AI assistant on Telegram that sees, remembers</text><text x="32" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#A1A1AA">and replies in Tanglish via a QLoRA fine-tuned Qwen2.5.</text>
+  <rect x="32" y="328" width="67" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="65.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Python</text><rect x="107" y="328" width="74" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="144" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Qwen2.5</text><rect x="189" y="328" width="60" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="219" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">QLoRA</text><rect x="257" y="328" width="95" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="304.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Florence-2</text><rect x="360" y="328" width="45" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="382.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">RAG</text><rect x="413" y="328" width="81" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="453.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Telegram</text>
+</g>
+<rect x="0.5" y="0.5" width="589" height="379" rx="19.5" fill="none" stroke="url(#edge)"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="380" viewBox="0 0 590 380" role="img" aria-label="Admission ChatBot — Answers admission questions from a custom document store — retrieval first, so every answer stays grounded.">
+
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/></linearGradient>
+  <radialGradient id="aura1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aura2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.28"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  <clipPath id="clip"><rect width="590" height="380" rx="20"/></clipPath>
+</defs>
+<style>
+  .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  
+</style>
+<g clip-path="url(#clip)">
+  <rect width="590" height="380" fill="#09090B"/>
+  
+  <rect width="590" height="164" fill="#111114"/>
+  <rect width="590" height="164" fill="url(#dots)"/>
+  <ellipse cx="530" cy="20" rx="220" ry="120" fill="url(#aura1)"/>
+  <g><rect x="70" y="30" width="56" height="64" rx="6" fill="#17171C" stroke="#33333C"/><path d="M80 46h36M80 56h36M80 66h24" stroke="#71717A" stroke-width="3" stroke-linecap="round"/><rect x="70" y="74" width="56" height="64" rx="6" fill="#17171C" stroke="#33333C"/><path d="M80 90h36M80 100h36M80 110h24" stroke="#71717A" stroke-width="3" stroke-linecap="round"/><rect x="150" y="52" width="56" height="64" rx="6" fill="#17171C" stroke="#33333C"/><path d="M160 68h36M160 78h36M160 88h24" stroke="#71717A" stroke-width="3" stroke-linecap="round"/><path d="M216 84h80" stroke="url(#acc)" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="20;0" dur="1s" repeatCount="indefinite"/></path><path d="M290 78l8 6-8 6" fill="none" stroke="#14B8A6" stroke-width="2"/><rect x="312" y="48" width="220" height="72" rx="14" fill="#17171C" stroke="#33333C"/><text x="330" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#D4D4D8">Grounded answer</text><text x="330" y="100" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#14B8A6">sim=0.91 · 3 sources</text></g>
+  <line x1="0" y1="164" x2="590" y2="164" stroke="#26262D"/>
+  <text x="32" y="204" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#14B8A6" letter-spacing="1.5">RAG CHATBOT</text>
+  <rect x="479" y="186" width="79" height="26" rx="13" fill="#17171C" stroke="#33333C"/><circle cx="495" cy="199" r="3.5" fill="#3B82F6"/><text x="503" y="203.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#D4D4D8">Shipped</text>
+  <text x="32" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#FAFAFA" letter-spacing="-0.5">Admission ChatBot</text>
+  <text x="32" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#A1A1AA">Answers admission questions from a custom document store</text><text x="32" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#A1A1AA">— retrieval first, so every answer stays grounded.</text>
+  <rect x="32" y="328" width="74" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="69" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Node.js</text><rect x="114" y="328" width="74" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="151" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Express</text><rect x="196" y="328" width="95" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="243.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Gemini API</text><rect x="299" y="328" width="95" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="346.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">Embeddings</text><rect x="402" y="328" width="45" height="26" rx="13" fill="#17171C" stroke="#33333C"/><text x="424.5" y="345.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#D4D4D8" text-anchor="middle">RAG</text>
+</g>
+<rect x="0.5" y="0.5" width="589" height="379" rx="19.5" fill="none" stroke="url(#edge)"/>
+</svg>
