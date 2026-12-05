@@ -24,7 +24,7 @@ async function fetchData() {
         totalCount
         nodes { stargazerCount languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } } }
       }
-      contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } } }
+      contributionsCollection { restrictedContributionsCount contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } } }
     }
   }`;
   const res = await fetch("https://api.github.com/graphql", {
@@ -46,7 +46,7 @@ async function fetchData() {
   }
   const cal = u.contributionsCollection.contributionCalendar;
   return {
-    total: cal.totalContributions,
+    total: cal.totalContributions + (u.contributionsCollection.restrictedContributionsCount || 0),
     weeks: cal.weeks.map((w) => w.contributionDays.map((d) => ({ n: d.contributionCount, date: d.date }))),
     repos: u.repositories.totalCount, stars, followers: u.followers.totalCount, langs,
   };
@@ -99,7 +99,7 @@ function render(d, C) {
     const x = pad + i * (kw + 16);
     s += `<rect x="${x}" y="${pad}" width="${kw}" height="104" rx="14" fill="${C.surf}" stroke="${C.line}"/>`;
     s += `<text x="${x + 22}" y="${pad + 50}" font-family="${F}" font-size="34" font-weight="800" letter-spacing="-1" fill="url(#acc)">${esc(n)}</text>`;
-    s += t(x + 22, pad + 74, l, { size: 14.5, w: 600 }) + t(x + 22, pad + 93, sub, { size: 12.5, fill: C.dim });
+    s += t(x + 22, pad + 75, l, { size: 16, w: 700 }) + t(x + 22, pad + 95, sub, { size: 13.5, fill: C.muted });
   });
 
   // Heatmap
@@ -112,7 +112,7 @@ function render(d, C) {
     const m = new Date(wk[0].date + "T00:00:00Z").getUTCMonth();
     if (m !== lastMonth && wi < d.weeks.length - 2 && x - lastLabelX > 44) {
       lastLabelX = x;
-      s += t(x, hy - 12, new Date(Date.UTC(2000, m, 1)).toLocaleString("en-US", { month: "short", timeZone: "UTC" }), { size: 11.5, fill: C.dim, mono: true });
+      s += t(x, hy - 12, new Date(Date.UTC(2000, m, 1)).toLocaleString("en-US", { month: "short", timeZone: "UTC" }), { size: 13, fill: C.muted, mono: true });
     }
     lastMonth = m;
     s += `<g class="c" style="animation-delay:${(wi * 0.025).toFixed(3)}s">`;
@@ -122,7 +122,7 @@ function render(d, C) {
     });
     s += `</g>`;
   });
-  ["Mon", "Wed", "Fri"].forEach((l, i) => (s += t(pad, hy + (1 + i * 2) * (cell + gap) + 12, l, { size: 11, fill: C.dim, mono: true })));
+  ["Mon", "Wed", "Fri"].forEach((l, i) => (s += t(pad, hy + (1 + i * 2) * (cell + gap) + 12, l, { size: 12.5, fill: C.muted, mono: true })));
   const ly = hy + 7 * (cell + gap) + 14;
   s += t(W - pad - 170, ly + 11, "Less", { size: 11.5, fill: C.dim, mono: true, anchor: "end" });
   C.levels.forEach((c, i) => (s += `<rect x="${W - pad - 160 + i * 20}" y="${ly}" width="14" height="14" rx="4" fill="${c}"/>`));
@@ -134,7 +134,7 @@ function render(d, C) {
   if (rest) top.push(["Other", { size: rest, color: "#8B8B94" }]);
   const sum = top.reduce((a, [, v]) => a + v.size, 0) || 1;
   const by = 400, bw = W - pad * 2;
-  s += t(pad, by - 14, "LANGUAGES", { size: 11.5, w: 600, fill: C.a2, mono: true, ls: 1.5 });
+  s += t(pad, by - 14, "LANGUAGES", { size: 13, w: 600, fill: C.a2, mono: true, ls: 1.5 });
   s += `<clipPath id="bar"><rect x="${pad}" y="${by}" width="${bw}" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">`;
   let bx = pad;
   top.forEach(([, v]) => { const w = (v.size / sum) * bw; s += `<rect x="${bx}" y="${by}" width="${w + 1}" height="10" fill="${v.color}"/>`; bx += w; });
@@ -142,8 +142,10 @@ function render(d, C) {
   let lx = pad;
   top.forEach(([name, v]) => {
     const label = `${name} ${((v.size / sum) * 100).toFixed(1)}%`;
-    s += `<circle cx="${lx + 5}" cy="${by + 34}" r="5" fill="${v.color}"/>` + t(lx + 16, by + 39, label, { size: 13, fill: C.muted });
-    lx += label.length * 7.4 + 34;
+    const w = label.length * 8.3 + 36;
+    if (lx + w > W - pad + 20) return;
+    s += `<circle cx="${lx + 6}" cy="${by + 35}" r="6" fill="${v.color}"/>` + t(lx + 18, by + 40, label, { size: 15, fill: C.muted });
+    lx += w;
   });
 
   const stamp = new Date().toISOString().slice(0, 10);

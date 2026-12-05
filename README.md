@@ -44,17 +44,19 @@
 </div>
 
 <details>
-<summary><b>Additional work</b></summary>
+<summary><b>Additional work — 8 more projects</b></summary>
 <br/>
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Yaseen's AI Kingdom** | 3D strategy-game style portfolio with clickable buildings, flight navigation and a day/night cycle | React Three Fiber · GSAP · Zustand · GLSL |
+| **[College RAG ChatBot](https://github.com/Yaseen120821/College-RAG-ChatBot)** | Retrieval-augmented assistant for college information | TypeScript · RAG |
+| **[Expense Tracker](https://github.com/Yaseen120821/Expense-Tracker)** | Personal expense tracking web app | TypeScript |
+| **[Expense Bot for Telegram](https://github.com/Yaseen120821/My-Expense-Bot-Tele)** | Log and review expenses by chatting with a Telegram bot | Python · Telegram API |
+| **[Superstore Sales Dashboard](https://github.com/Yaseen120821/Excel-Sales-Dashboard-Superstore)** | Interactive sales dashboard with pivots, slicers, what-if analysis and scenario manager | Excel |
+| **Yaseen's AI Kingdom** | 3D strategy-game style portfolio with clickable buildings and a day/night cycle | React Three Fiber · GSAP · GLSL |
+| **Smart Parking IoT** | Slot detection with ultrasonic sensors, streamed to a web and Android app | Arduino · ESP32 · Android |
 | **Face Attendance** | Face-recognition attendance system | Python · Computer Vision |
-| **Smart Parking IoT** | Slot detection with ultrasonic sensors, streamed to a web and Android app with maps | Arduino · ESP32 · Android |
 | **ASL Teams Bot** | Sign-language assistant inside Microsoft Teams | Azure OpenAI · Bot Framework |
-| **AI Appointment Scheduler** | Automated booking agent with AI replies | n8n · LLM APIs |
-| **SuperStore Sales Dashboard** | Multi-page BI dashboard with filters and dark mode | HTML · Chart.js |
 
 </details>
 
@@ -81,6 +83,4 @@
 
 <br/><br/>
 
-<a href="mailto:mohameedyaseen2005@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cta-light.svg"/><img src="assets/cta.svg" width="100%" alt="Let's build something intelligent — mohameedyaseen2005@gmail.com"/></picture></a>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/closing-light.svg"/><img src="assets/closing.svg" width="100%" alt="Code. Automate. Build with AI. Solve real problems. Create impact."/></picture>
+<a href="mailto:mohameedyaseen2005@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"/><img src="assets/footer.svg" width="100%" alt="Let's build something intelligent — mohameedyaseen2005@gmail.com. Code. Automate. Build with AI. Solve real problems. Create impact."/></picture></a>
