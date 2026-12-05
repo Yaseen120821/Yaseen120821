@@ -81,7 +81,9 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-light.svg"/><img src="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-dark.svg" width="100%" alt="Live GitHub activity: contributions, streaks, repositories and languages"/></picture>
 
-<sub>Self-hosted stats — rebuilt every 6 hours by a GitHub Action in this repository.</sub>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/recent-light.svg"/><img src="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/recent-dark.svg" width="100%" alt="Recently shipped: my six most recently updated repositories"/></picture>
+
+<sub>Self-hosted and always current — rebuilt every 6 hours by a GitHub Action in this repository.</sub>
 
 <br/><br/>
 
