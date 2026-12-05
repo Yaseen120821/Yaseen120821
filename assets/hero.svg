@@ -2,10 +2,10 @@
 
 <defs>
   <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/></linearGradient>
   <radialGradient id="aura1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
   <radialGradient id="aura2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.28"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
-  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/></pattern>
   <clipPath id="clip"><rect width="1200" height="540" rx="20"/></clipPath>
 </defs>
 <style>
@@ -36,35 +36,53 @@
   <text x="126" y="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#FAFAFA">Mohameed Yaseen M</text>
   <text x="126" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#A1A1AA">AI Engineer · B.E. CSE (AI &amp; ML), Rathinam Technical Campus</text>
   
-  <rect x="704" y="92" width="440" height="356" rx="16" fill="#111114" stroke="#26262D"/>
-  <rect x="704" y="92" width="440" height="48" rx="16" fill="#17171C"/>
-  <rect x="704" y="124" width="440" height="16" fill="#17171C"/>
-  <line x1="704" y1="140" x2="1144" y2="140" stroke="#26262D"/>
-  <circle cx="726" cy="116" r="5" fill="#3F3F46"/><circle cx="742" cy="116" r="5" fill="#3F3F46"/><circle cx="758" cy="116" r="5" fill="#3F3F46"/>
-  <text x="782" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A1A1AA">yaseen / ai-engineer</text>
-  <rect x="1062" y="105" width="64" height="22" rx="11" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.4"/>
-  <circle class="pulse" cx="1076" cy="116" r="3.5" fill="#22C55E"/>
-  <text x="1100" y="120.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#22C55E" text-anchor="middle" letter-spacing="1">LIVE</text><text x="728" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#71717A">Focus</text><text x="832" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#D4D4D8">LLM apps · RAG · Agentic AI</text><line x1="728" y1="192" x2="1120" y2="192" stroke="#26262D" stroke-dasharray="2 4"/><text x="728" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#71717A">Stack</text><text x="832" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#D4D4D8">Python · TypeScript · Next.js</text><line x1="728" y1="232" x2="1120" y2="232" stroke="#26262D" stroke-dasharray="2 4"/><text x="728" y="256" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#71717A">Training</text><text x="832" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#D4D4D8">QLoRA fine-tunes on Qwen2.5</text><line x1="728" y1="272" x2="1120" y2="272" stroke="#26262D" stroke-dasharray="2 4"/><text x="728" y="296" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#71717A">Shipping</text><text x="832" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#D4D4D8">AI Interviewer · Sana</text><line x1="728" y1="312" x2="1120" y2="312" stroke="#26262D" stroke-dasharray="2 4"/><text x="728" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#71717A">Experience</text><text x="832" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#D4D4D8">ML Intern — Appin Technology</text><text x="728" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#71717A">Capability growth</text><text x="1120" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#14B8A6" text-anchor="end">▲ compounding</text><rect x="728" y="418.1" width="28" height="9.9" rx="4" fill="url(#acc)" fill-opacity="0.35">
-      <animate attributeName="height" from="0" to="9.9" dur="1.2s" begin="0s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="418.1" dur="1.2s" begin="0s" fill="freeze"/></rect><rect x="767.5" y="413.7" width="28" height="14.3" rx="4" fill="url(#acc)" fill-opacity="0.415">
-      <animate attributeName="height" from="0" to="14.3" dur="1.2s" begin="0.08s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="413.7" dur="1.2s" begin="0.08s" fill="freeze"/></rect><rect x="807" y="415.9" width="28" height="12.100000000000001" rx="4" fill="url(#acc)" fill-opacity="0.48">
-      <animate attributeName="height" from="0" to="12.100000000000001" dur="1.2s" begin="0.16s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="415.9" dur="1.2s" begin="0.16s" fill="freeze"/></rect><rect x="846.5" y="409.3" width="28" height="18.700000000000003" rx="4" fill="url(#acc)" fill-opacity="0.5449999999999999">
-      <animate attributeName="height" from="0" to="18.700000000000003" dur="1.2s" begin="0.24s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="409.3" dur="1.2s" begin="0.24s" fill="freeze"/></rect><rect x="886" y="411.5" width="28" height="16.5" rx="4" fill="url(#acc)" fill-opacity="0.61">
-      <animate attributeName="height" from="0" to="16.5" dur="1.2s" begin="0.32s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="411.5" dur="1.2s" begin="0.32s" fill="freeze"/></rect><rect x="925.5" y="403.8" width="28" height="24.200000000000003" rx="4" fill="url(#acc)" fill-opacity="0.675">
-      <animate attributeName="height" from="0" to="24.200000000000003" dur="1.2s" begin="0.4s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="403.8" dur="1.2s" begin="0.4s" fill="freeze"/></rect><rect x="965" y="406" width="28" height="22" rx="4" fill="url(#acc)" fill-opacity="0.74">
-      <animate attributeName="height" from="0" to="22" dur="1.2s" begin="0.48s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="406" dur="1.2s" begin="0.48s" fill="freeze"/></rect><rect x="1004.5" y="399.4" width="28" height="28.6" rx="4" fill="url(#acc)" fill-opacity="0.8049999999999999">
-      <animate attributeName="height" from="0" to="28.6" dur="1.2s" begin="0.56s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="399.4" dur="1.2s" begin="0.56s" fill="freeze"/></rect><rect x="1044" y="396.1" width="28" height="31.900000000000002" rx="4" fill="url(#acc)" fill-opacity="0.87">
-      <animate attributeName="height" from="0" to="31.900000000000002" dur="1.2s" begin="0.64s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="396.1" dur="1.2s" begin="0.64s" fill="freeze"/></rect><rect x="1083.5" y="392.8" width="28" height="35.2" rx="4" fill="url(#acc)" fill-opacity="0.9349999999999999">
-      <animate attributeName="height" from="0" to="35.2" dur="1.2s" begin="0.72s" fill="freeze"/>
-      <animate attributeName="y" from="428" to="392.8" dur="1.2s" begin="0.72s" fill="freeze"/></rect>
+  <rect x="704" y="84" width="440" height="372" rx="16" fill="#111114" stroke="#26262D"/>
+  <path d="M704 132V100a16 16 0 0 1 16-16h408a16 16 0 0 1 16 16V132z" fill="#17171C"/>
+  <line x1="704" y1="132" x2="1144" y2="132" stroke="#26262D"/>
+  <circle cx="726" cy="108" r="5" fill="${C.knob}"/><circle cx="742" cy="108" r="5" fill="${C.knob}"/><circle cx="758" cy="108" r="5" fill="${C.knob}"/>
+  <text x="782" y="113" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A1A1AA">talent-agent · run #2027</text>
+  <rect x="1052" y="97" width="74" height="22" rx="11" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.4"/>
+  <circle class="pulse" cx="1066" cy="108" r="3.5" fill="#22C55E"/>
+  <text x="1094" y="112.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#22C55E" text-anchor="middle" letter-spacing="1">AGENT</text>
+  <clipPath id="type1"><rect x="728" y="150" width="392" height="28">
+    <animate attributeName="width" values="0;0;392;392;0" keyTimes="0.0000;0.0250;0.1583;0.9833;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <g clip-path="url(#type1)">
+    <text x="728" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#14B8A6">❯</text>
+    <text x="748" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="400" fill="#D4D4D8">find_engineer(ships=True, domain="GenAI")</text>
+  </g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1750;0.2000;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1750;0.1833;0.2667;0.2708;1.0000" dur="12s" repeatCount="indefinite"/>
+        <circle cx="738" cy="207" r="7" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="30 14" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 738 207" to="360 738 207" dur="0.8s" repeatCount="indefinite"/></circle></g>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2667;0.2917;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/><circle cx="738" cy="207" r="9" fill="#22C55E" fill-opacity="0.15"/>
+        <path d="M734 207l3 3 5-6" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="758" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#D4D4D8">Scanning repositories &amp; live products</text>
+    </g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2833;0.3083;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2833;0.2917;0.3750;0.3792;1.0000" dur="12s" repeatCount="indefinite"/>
+        <circle cx="738" cy="245" r="7" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="30 14" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 738 245" to="360 738 245" dur="0.8s" repeatCount="indefinite"/></circle></g>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3750;0.4000;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/><circle cx="738" cy="245" r="9" fill="#22C55E" fill-opacity="0.15"/>
+        <path d="M734 245l3 3 5-6" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="758" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#D4D4D8">Ranking skills — LLMs · RAG · Agents</text>
+    </g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3917;0.4167;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3917;0.4000;0.4833;0.4875;1.0000" dur="12s" repeatCount="indefinite"/>
+        <circle cx="738" cy="283" r="7" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="30 14" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 738 283" to="360 738 283" dur="0.8s" repeatCount="indefinite"/></circle></g>
+      <g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.4833;0.5083;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/><circle cx="738" cy="283" r="9" fill="#22C55E" fill-opacity="0.15"/>
+        <path d="M734 283l3 3 5-6" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="758" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#D4D4D8">Verifying fine-tuning &amp; full-stack work</text>
+    </g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5083;0.5333;0.9417;0.9750;1.0000" dur="12s" repeatCount="indefinite"/>
+    <rect x="724" y="320" width="400" height="116" rx="14" fill="#3B82F6" fill-opacity="0.07" stroke="url(#acc)" stroke-opacity="0.8"/>
+    <text x="744" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#22C55E" letter-spacing="1.5">✓ MATCH FOUND</text>
+    <text x="744" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#FAFAFA" letter-spacing="-0.3">Mohameed Yaseen M</text>
+    <text x="744" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#A1A1AA">AI Engineer · ships end to end</text>
+    <text x="744" y="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#A1A1AA">Open to roles · Class of 2027</text>
+    <circle cx="1068" cy="378" r="30" fill="none" stroke="#33333C" stroke-width="6"/>
+    <circle cx="1068" cy="378" r="30" fill="none" stroke="url(#acc)" stroke-width="6" stroke-linecap="round"
+      stroke-dasharray="182.8 188.5" transform="rotate(-90 1068 378)">
+      <animate attributeName="stroke-dasharray" values="0 188.5;0 188.5;182.8 188.5;182.8 188.5" keyTimes="0.0000;0.5167;0.6167;1.0000" dur="12s" repeatCount="indefinite"/></circle>
+    <text x="1068" y="383" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#FAFAFA" text-anchor="middle">97%</text>
+    <text x="1068" y="426" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#71717A" text-anchor="middle">role fit</text>
+  </g>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="539" rx="19.5" fill="none" stroke="url(#edge)"/>
 </svg>
