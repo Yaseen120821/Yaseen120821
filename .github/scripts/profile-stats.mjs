@@ -24,7 +24,7 @@ async function fetchData() {
         totalCount
         nodes { stargazerCount languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } } }
       }
-      recent: repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 6, orderBy: { field: PUSHED_AT, direction: DESC }) {
+      recent: repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 20, orderBy: { field: PUSHED_AT, direction: DESC }) {
         nodes { name description pushedAt url primaryLanguage { name color } }
       }
       contributionsCollection { restrictedContributionsCount contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } } }
@@ -52,7 +52,7 @@ async function fetchData() {
     total: cal.totalContributions + (u.contributionsCollection.restrictedContributionsCount || 0),
     weeks: cal.weeks.map((w) => w.contributionDays.map((d) => ({ n: d.contributionCount, date: d.date }))),
     repos: u.repositories.totalCount, stars, followers: u.followers.totalCount, langs,
-    recent: u.recent.nodes.filter((r) => r.name.toLowerCase() !== login.toLowerCase()).slice(0, 6),
+    recent: u.recent.nodes.filter((r) => r.name.toLowerCase() !== login.toLowerCase() && !/(^|[-_ ])(test|demo|sample|practice|temp|tmp|hello[-_ ]?world)([-_ ]|$)/i.test(r.name)).slice(0, 6),
   };
 }
 
