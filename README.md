@@ -1,24 +1,24 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero.svg" width="100%" alt="Mohameed Yaseen M — AI systems, engineered to ship. An AI talent agent finds a 97% role-fit match."/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero.svg" width="100%" alt="Mohameed Yaseen M — AI Engineer, Full-Stack Developer, GenAI Builder"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg"/><img src="assets/metrics.svg" width="100%" alt="15+ projects built · 6+ LLM providers integrated · 1 ML internship · B.E. CSE (AI & ML) 2027"/></picture>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/mohameed-yaseen-m-974059374/"><img src="https://img.shields.io/badge/LinkedIn-111114?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:mohameedyaseen2005@gmail.com"><img src="https://img.shields.io/badge/Email-111114?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linked-story.vercel.app/"><img src="https://img.shields.io/badge/Live%20Product-111114?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Product"/></a>
-<a href="https://leetcode.com/u/mohamedyaseenm_1225/"><img src="https://img.shields.io/badge/LeetCode-111114?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-<a href="https://www.hackerrank.com/profile/mohameedyaseen21"><img src="https://img.shields.io/badge/HackerRank-111114?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+<a href="https://www.linkedin.com/in/mohameed-yaseen-m-974059374/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"/><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></picture></a>
+<a href="mailto:mohameedyaseen2005@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"/><img src="assets/btn-email.svg" height="44" alt="Email"/></picture></a>
+<a href="https://leetcode.com/u/mohamedyaseenm_1225/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-leetcode-light.svg"/><img src="assets/btn-leetcode.svg" height="44" alt="LeetCode"/></picture></a>
+<a href="https://www.hackerrank.com/profile/mohameedyaseen21"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-hackerrank-light.svg"/><img src="assets/btn-hackerrank.svg" height="44" alt="HackerRank"/></picture></a>
+<a href="https://github.com/Yaseen120821?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-repos-light.svg"/><img src="assets/btn-repos.svg" height="44" alt="All repositories"/></picture></a>
 
 </div>
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg"/><img src="assets/title-about.svg" width="100%" alt="01 — About: the person behind the commits"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg"/><img src="assets/title-about.svg" width="100%" alt="01 — About: the person behind the products"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/bento-light.svg"/><img src="assets/bento.svg" width="100%" alt="Engineer first, product-minded always. Now building AI Interviewer and Sana; learning MCP and multi-agent systems; open to AI Engineer and Data Scientist roles."/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg"/><img src="assets/about.svg" width="100%" alt="Engineer first, product-minded always. Now building AI Interviewer and Sana; learning MCP and multi-agent systems; open to AI Engineer and Data Scientist roles."/></picture>
 
 <br/><br/>
 
@@ -44,7 +44,7 @@
 </div>
 
 <details>
-<summary><b>More from the lab</b></summary>
+<summary><b>Additional work</b></summary>
 <br/>
 
 | Project | What it does | Built with |
@@ -76,15 +76,11 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-light.svg"/><img src="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-dark.svg" width="100%" alt="Live GitHub activity: contributions, streaks, repositories and languages"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-contribution-grid-snake.svg"/><img src="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation"/></picture>
 
-<sub>Stats and contribution graph are rebuilt every 6 hours by a GitHub Action in this repo.</sub>
+<sub>Self-hosted stats — rebuilt every 6 hours by a GitHub Action in this repository.</sub>
 
 <br/><br/>
 
 <a href="mailto:mohameedyaseen2005@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cta-light.svg"/><img src="assets/cta.svg" width="100%" alt="Let's build something intelligent — mohameedyaseen2005@gmail.com"/></picture></a>
 
-<div align="center">
-<br/>
-<img src="https://komarev.com/ghpvc/?username=Yaseen120821&label=Profile%20views&color=3B82F6&style=flat-square" alt="Profile views"/>
-</div>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/closing-light.svg"/><img src="assets/closing.svg" width="100%" alt="Code. Automate. Build with AI. Solve real problems. Create impact."/></picture>

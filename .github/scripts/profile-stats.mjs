@@ -7,10 +7,10 @@ import path from "node:path";
 const [login = "Yaseen120821", outDir = "dist"] = process.argv.slice(2);
 
 const THEMES = {
-  dark: { suffix: "dark", bg: "#09090B", surf: "#111114", line: "#26262D", text: "#FAFAFA", muted: "#A1A1AA", dim: "#71717A", a1: "#3B82F6", a2: "#14B8A6", dot: "#FFFFFF", edge: "#FFFFFF",
-    levels: ["#17171C", "#172F55", "#1D4ED8", "#0EA5E9", "#14B8A6"] },
-  light: { suffix: "light", bg: "#FFFFFF", surf: "#F8FAFC", line: "#E4E4E7", text: "#09090B", muted: "#52525B", dim: "#71717A", a1: "#2563EB", a2: "#0D9488", dot: "#000000", edge: "#000000",
-    levels: ["#EEF2F6", "#BFDBFE", "#60A5FA", "#2563EB", "#0D9488"] },
+  dark: { suffix: "dark", bg: "#0B0A14", surf: "#13111D", line: "#27223A", text: "#FAFAFA", muted: "#A6A1B8", dim: "#76718A", a1: "#8B5CF6", a2: "#C084FC", dot: "#FFFFFF", edge: "#C4B5FD",
+    levels: ["#1A1727", "#3B2A6B", "#6D28D9", "#8B5CF6", "#C084FC"] },
+  light: { suffix: "light", bg: "#FFFFFF", surf: "#FAF8FF", line: "#EAE5F7", text: "#0B0A14", muted: "#57536A", dim: "#76718A", a1: "#7C3AED", a2: "#A855F7", dot: "#000000", edge: "#7C3AED",
+    levels: ["#F3F0FF", "#DDD6FE", "#A78BFA", "#7C3AED", "#5B21B6"] },
 };
 const F = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif";
 const M = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace";
