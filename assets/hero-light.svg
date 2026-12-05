@@ -28,8 +28,8 @@
 
   <rect x="64" y="64" width="318" height="32" rx="16" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.55"/>
   <text x="223" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#DDD6FE" text-anchor="middle">AI  ×  Full-Stack  ×  Product Engineering</text>
-  <text x="60" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="#FAFAFA" letter-spacing="-2.5">Mohameed</text>
-  <text x="60" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.5" fill="url(#acc)">Yaseen M</text>
+  <text x="60" y="172" font-family="Georgia, 'Times New Roman', 'Noto Serif', serif" font-size="80" font-weight="400" letter-spacing="-1.5" fill="#FAFAFA">Mohameed</text>
+  <text x="60" y="252" font-family="Georgia, 'Times New Roman', 'Noto Serif', serif" font-size="80" font-style="italic" font-weight="400" letter-spacing="-1.5" fill="url(#acc)">Yaseen M</text>
   <text x="64" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#DCD8E8">AI Engineer  ·  Full-Stack Developer  ·  GenAI Builder</text>
   <text x="64" y="340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#A6A1B8">Building AI-native products, intelligent automation systems</text>
   <text x="64" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#A6A1B8">and real-world solutions that create meaningful impact.</text>

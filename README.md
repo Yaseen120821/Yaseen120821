@@ -1,10 +1,8 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero.svg" width="100%" alt="Mohameed Yaseen M — AI Engineer, Full-Stack Developer, GenAI Builder"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero.svg" width="100%" alt="Mohameed Yaseen M — AI Engineer, Full-Stack Developer, GenAI Builder. Building AI-native products, intelligent automation systems and real-world solutions."/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg"/><img src="assets/metrics.svg" width="100%" alt="15+ projects built · 6+ LLM providers integrated · 1 ML internship · B.E. CSE (AI & ML) 2027"/></picture>
-
-<br/>
 
 <a href="https://www.linkedin.com/in/mohameed-yaseen-m-974059374/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"/><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></picture></a>
 <a href="mailto:mohameedyaseen2005@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"/><img src="assets/btn-email.svg" height="44" alt="Email"/></picture></a>
@@ -16,43 +14,42 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-about-light.svg"/><img src="assets/title-about.svg" width="100%" alt="01 — About: the person behind the products"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-brief-light.svg"/><img src="assets/title-brief.svg" width="100%" alt="01 — Executive brief: the short version, for busy readers"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg"/><img src="assets/about.svg" width="100%" alt="Engineer first, product-minded always. Now building AI Interviewer and Sana; learning MCP and multi-agent systems; open to AI Engineer and Data Scientist roles."/></picture>
-
-<br/><br/>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-capabilities-light.svg"/><img src="assets/title-capabilities.svg" width="100%" alt="02 — Capabilities: what I bring to an AI team"/></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg"/><img src="assets/capabilities.svg" width="100%" alt="LLM apps & RAG · Agentic systems · Model fine-tuning · Full-stack product"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/brief-light.svg"/><img src="assets/brief.svg" width="100%" alt="I build AI products that make it to production. Seeking AI Engineer, Data Scientist and GenAI roles. ML Intern at Appin Technology. B.E. CSE (AI & ML), Rathinam, 2027."/></picture>
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-work-light.svg"/><img src="assets/title-work.svg" width="100%" alt="03 — Selected work: products I've designed, built and shipped"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-principles-light.svg"/><img src="assets/title-principles.svg" width="100%" alt="02 — Operating principles: how I build"/></picture>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/principles-light.svg"/><img src="assets/principles.svg" width="100%" alt="01 Ship to real users · 02 Ground every answer · 03 Right-size the model · 04 Design is a feature"/></picture>
 
-<a href="https://github.com/Yaseen120821?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-interviewer-light.svg"/><img src="assets/work-interviewer.svg" width="49%" alt="AI Interviewer — live mock interviews with an AI interviewer"/></picture></a>
-<a href="https://github.com/Yaseen120821?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-sana-light.svg"/><img src="assets/work-sana.svg" width="49%" alt="Sana — multimodal personal AI assistant on Telegram"/></picture></a>
-<a href="https://linked-story.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-linkedstory-light.svg"/><img src="assets/work-linkedstory.svg" width="49%" alt="LinkedStory — AI personal branding platform (live)"/></picture></a>
-<a href="https://github.com/Yaseen120821/Admission-ChatBot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-admission-light.svg"/><img src="assets/work-admission.svg" width="49%" alt="Admission ChatBot — RAG assistant for admission queries"/></picture></a>
-<a href="https://github.com/Yaseen120821?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-resume-light.svg"/><img src="assets/work-resume.svg" width="49%" alt="AI Resume Screener — LLM resume parsing and scoring"/></picture></a>
-<a href="https://github.com/Yaseen120821?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-shortly-light.svg"/><img src="assets/work-shortly.svg" width="49%" alt="ShortLy — URL shortener with analytics dashboard"/></picture></a>
+<br/><br/>
 
-<sub><b>LinkedStory</b> — <a href="https://linked-story.vercel.app/">live product</a> · <a href="https://github.com/Yaseen120821/Linked_Story">source</a> &nbsp;|&nbsp; <b>Admission ChatBot</b> — <a href="https://github.com/Yaseen120821/Admission-ChatBot">source</a> &nbsp;|&nbsp; <a href="https://github.com/Yaseen120821?tab=repositories">All repositories →</a></sub>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-cases-light.svg"/><img src="assets/title-cases.svg" width="100%" alt="03 — Case studies: problem, approach, outcome"/></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/case-interviewer-light.svg"/><img src="assets/case-interviewer.svg" width="100%" alt="Case study 01 — AI Interviewer: live AI interviews across voice, text and a coding round with a multi-provider LLM cascade"/></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/case-sana-light.svg"/><img src="assets/case-sana.svg" width="100%" alt="Case study 02 — Sana: multimodal Telegram assistant with a QLoRA fine-tuned Qwen2.5"/></picture>
+
+<a href="https://linked-story.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/case-linkedstory-light.svg"/><img src="assets/case-linkedstory.svg" width="100%" alt="Case study 03 — LinkedStory: AI personal-branding platform, live on Vercel"/></picture></a>
+
+<div align="center"><sub><b>LinkedStory</b> — <a href="https://linked-story.vercel.app/">open the live product</a> · <a href="https://github.com/Yaseen120821/Linked_Story">source code</a></sub></div>
+
+<br/><br/>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-index-light.svg"/><img src="assets/title-index.svg" width="100%" alt="04 — Shipped work: everything else, at a glance"/></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/index-light.svg"/><img src="assets/index.svg" width="100%" alt="Shipped work: Admission ChatBot, College RAG ChatBot, AI Resume Screener, ShortLy, Expense Bot, Superstore Dashboard"/></picture>
+
+<div align="center"><sub>Source: <a href="https://github.com/Yaseen120821/Admission-ChatBot">Admission ChatBot</a> · <a href="https://github.com/Yaseen120821/College-RAG-ChatBot">College RAG ChatBot</a> · <a href="https://github.com/Yaseen120821/My-Expense-Bot-Tele">Expense Bot</a> · <a href="https://github.com/Yaseen120821/Excel-Sales-Dashboard-Superstore">Superstore Dashboard</a> · <a href="https://github.com/Yaseen120821/Expense-Tracker">Expense Tracker</a></sub></div>
 
 <details>
-<summary><b>Additional work — 8 more projects</b></summary>
+<summary><b>Earlier experiments</b></summary>
 <br/>
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[College RAG ChatBot](https://github.com/Yaseen120821/College-RAG-ChatBot)** | Retrieval-augmented assistant for college information | TypeScript · RAG |
-| **[Expense Tracker](https://github.com/Yaseen120821/Expense-Tracker)** | Personal expense tracking web app | TypeScript |
-| **[Expense Bot for Telegram](https://github.com/Yaseen120821/My-Expense-Bot-Tele)** | Log and review expenses by chatting with a Telegram bot | Python · Telegram API |
-| **[Superstore Sales Dashboard](https://github.com/Yaseen120821/Excel-Sales-Dashboard-Superstore)** | Interactive sales dashboard with pivots, slicers, what-if analysis and scenario manager | Excel |
 | **Yaseen's AI Kingdom** | 3D strategy-game style portfolio with clickable buildings and a day/night cycle | React Three Fiber · GSAP · GLSL |
 | **Smart Parking IoT** | Slot detection with ultrasonic sensors, streamed to a web and Android app | Arduino · ESP32 · Android |
 | **Face Attendance** | Face-recognition attendance system | Python · Computer Vision |
@@ -62,22 +59,27 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-stack-light.svg"/><img src="assets/title-stack.svg" width="100%" alt="04 — Technology: the stack behind the products"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-evidence-light.svg"/><img src="assets/title-evidence.svg" width="100%" alt="05 — Evidence matrix: every skill, backed by a project"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"/><img src="assets/stack.svg" width="100%" alt="Technology stack grouped by languages, AI/ML/LLM, data science, product engineering, data & storage, and cloud/automation/IoT"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/evidence-light.svg"/><img src="assets/evidence.svg" width="100%" alt="Skills mapped to the projects that use them"/></picture>
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-journey-light.svg"/><img src="assets/title-journey.svg" width="100%" alt="05 — Journey: experience and education"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-stack-light.svg"/><img src="assets/title-stack.svg" width="100%" alt="06 — Technology: the stack behind the products"/></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"/><img src="assets/stack.svg" width="100%" alt="Technology stack grouped by languages, AI and LLMs, data science, product engineering, and data, cloud and ops"/></picture>
+
+<br/><br/>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-journey-light.svg"/><img src="assets/title-journey.svg" width="100%" alt="07 — Journey: experience and education"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg"/><img src="assets/journey.svg" width="100%" alt="2023 B.E. CSE (AI & ML) · ML Intern at Appin Technology · 2026 AI Interviewer final-year project · 2027 next: AI Engineer"/></picture>
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-activity-light.svg"/><img src="assets/title-activity.svg" width="100%" alt="06 — Open-source activity: live from GitHub"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/title-activity-light.svg"/><img src="assets/title-activity.svg" width="100%" alt="08 — Open-source activity: live from GitHub"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-light.svg"/><img src="https://raw.githubusercontent.com/Yaseen120821/Yaseen120821/output/github-stats-dark.svg" width="100%" alt="Live GitHub activity: contributions, streaks, repositories and languages"/></picture>
-
 
 <sub>Self-hosted stats — rebuilt every 6 hours by a GitHub Action in this repository.</sub>
 
