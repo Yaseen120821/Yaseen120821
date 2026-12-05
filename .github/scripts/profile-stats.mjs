@@ -92,7 +92,7 @@ function render(d, C) {
       ? [`${current}`, "Current streak", "days in a row"]
       : [`${d.weeks.flat().filter((x) => x.n > 0).length}`, "Active days", "with contributions, past year"],
     [`${longest}`, "Longest streak", "days, past year"],
-    [`${d.repos}`, "Public repositories", `${d.stars} stars · ${d.followers} followers`],
+    [`${d.repos}`, "Public repositories", d.stars >= 5 ? `${d.stars} stars · ${d.followers} followers` : "original, non-fork projects"],
   ];
   const kw = (W - pad * 2 - 16 * 3) / 4;
   kpis.forEach(([n, l, sub], i) => {
